@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(where python:*)",
+      "Bash(where python3:*)",
+      "Bash(/c/Users/user/AppData/Local/Programs/Python/Python312/python.exe:*)",
+      "Bash(PYTHONIOENCODING=utf-8 /c/Users/user/AppData/Local/Programs/Python/Python312/python.exe:*)",
+      "Bash(mv \"階段一_程式語言\" \"階段1_程式語言\")",
+      "Bash(mv \"階段二_LeetCode\" \"階段2_LeetCode\")",
+      "Bash(mv \"階段三_系統設計\" \"階段3_系統設計\")",
+      "Bash(mv \"階段四_資料工程\" \"階段4_資料工程\")",
+      "Bash(mv \"階段五_AI_ML\" \"階段5_AI_ML\")",
+      "Bash(git config:*)",
+      "Bash(gh auth:*)",
+      "Bash(gh repo:*)",
+      "Bash(gh:*)"
+    ]
+  }
+}
