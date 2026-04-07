@@ -13,7 +13,9 @@
       "Bash(git config:*)",
       "Bash(gh auth:*)",
       "Bash(gh repo:*)",
-      "Bash(gh:*)"
+      "Bash(gh:*)",
+      "Bash(mkdir -p \"Day1_Python_OOP\" \"Day2_進階資料結構\")",
+      "Bash(mv dunner.py cart.py matrix.py inheritance.py abstract_class.py Day1_Python_OOP/)"
     ]
   }
 }
